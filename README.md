@@ -3,7 +3,7 @@
 Presentation page for RPGreen, the Android app where what you eat builds your pixel-art hero.
 
 - `index.html`: the whole page (HTML, CSS and a little JavaScript, no build step)
-- `img/`: app screenshots and the logo
+- `img/`: app screenshots (including the title screen) and the logo
 
 Open `index.html` in a browser to preview it.
 
