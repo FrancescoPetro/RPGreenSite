@@ -9,7 +9,7 @@ Open `index.html` in a browser to preview it.
 
 ## Download link
 
-Set `DOWNLOAD_URL` near the end of `index.html` to the public APK link. Until it is set, the Download buttons point to the install section and say the link is coming soon.
+The Download buttons point to `releases/latest/download/RPGreen.apk`. To ship a new version, create a GitHub release and attach the new APK named `RPGreen.apk`; the site needs no change.
 
 ## Credits
 
