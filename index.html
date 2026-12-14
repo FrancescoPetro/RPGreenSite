@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RPGreen</title>
-<meta name="claude:search" content="Presentation site for RPGreen, an Android app that turns nutrition tracking into a pixel-art RPG where what you eat builds a hero's attributes and restaurant meals become dungeon runs. Visitors see app screenshots, how attributes and dungeons work, example days, and how to install the APK. Dark night-sky retro game look with pixel fonts, like a classic 16-bit game landing page.">
+<meta name="claude:search" content="Presentation site for RPGreen, an Android app that turns nutrition tracking into a pixel-art RPG where what you eat builds a hero's attributes and restaurant meals become dungeon runs. Visitors see app screenshots, how attributes and dungeons work, and how to install the APK. Dark night-sky retro game look with pixel fonts, like a classic 16-bit game landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
@@ -106,15 +106,8 @@ nav .links a:hover{color:var(--gold)}
 .dshots figcaption{margin-top:8px;color:var(--dim);font-size:20px}
 @media(max-width:900px){.dgrid{grid-template-columns:minmax(0,1fr)}.dshots{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* Use cases */
-.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
-.case .when{font:11px "Press Start 2P",monospace;color:var(--green)}
-.case h3{margin:12px 0 10px;font-size:13px;line-height:1.6}
-.case ol{margin:0;padding-left:1.2em;color:var(--ink)}
-.case li{margin:5px 0}
-.case li::marker{color:var(--gold)}
+
 .note{color:var(--dim);font-size:19px;margin-top:14px}
-@media(max-width:900px){.cases{grid-template-columns:minmax(0,1fr)}}
 
 /* Today + effects */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
@@ -155,7 +148,7 @@ footer b{color:var(--ink);font-weight:400}
 <nav>
   <div class="wrap">
     <a class="brand" href="#top"><img class="pix" src="img/logo.png" alt="">RPGreen</a>
-    <div class="links"><a href="#stats">Stats</a><a href="#day">A day</a><a href="#dungeon">Dungeons</a><a href="#cases">Examples</a><a href="#install">Install</a></div>
+    <div class="links"><a href="#stats">Stats</a><a href="#day">A day</a><a href="#dungeon">Dungeons</a><a href="#install">Install</a></div>
     <a class="btn dl" href="#install">Download</a>
   </div>
 </nav>
@@ -241,47 +234,7 @@ footer b{color:var(--ink);font-weight:400}
   </div>
 </section>
 
-<section class="band" id="cases">
-  <div class="wrap">
-    <h2>A few real days</h2>
-    <div class="cases">
-      <div class="case panel">
-        <span class="when">Saturday night</span>
-        <h3>Dinner at an Italian place</h3>
-        <ol>
-          <li>Tap Enter dungeon, pick Italian: the Catacombs of Carbonara.</li>
-          <li>The Gate: a glass of red wine beats the Thirst Slime.</li>
-          <li>The Hall: bread and minestrone clear the Goblin Pack.</li>
-          <li>The Lair: spaghetti with meatballs takes down the Demon Lord.</li>
-          <li>The Vault: skip dessert, or log the tiramisu. Both count.</li>
-        </ol>
-      </div>
-      <div class="case panel">
-        <span class="when">Tuesday, supermarket</span>
-        <h3>Choosing a snack</h3>
-        <ol>
-          <li>Open Loot and scan two yoghurts.</li>
-          <li>One drops as Legendary, the other as Common.</li>
-          <li>Take the Legendary one; it goes straight into your snack pouch.</li>
-          <li>Its protein counts toward your Strength for the day.</li>
-        </ol>
-      </div>
-      <div class="case panel">
-        <span class="when">Thursday, 7 pm</span>
-        <h3>What am I missing today?</h3>
-        <ol>
-          <li>Open Today: fibre and vitamin C bars are still short.</li>
-          <li>Defence is the low one: it runs on fibre and plant foods.</li>
-          <li>Add a big salad and an orange to dinner.</li>
-          <li>Five different plants today earns the Rainbow Plate buff.</li>
-        </ol>
-      </div>
-    </div>
-    <p class="note">Example days showing how the features work together.</p>
-  </div>
-</section>
-
-<section class="band" id="effects" style="padding-top:0">
+<section class="band" id="effects">
   <div class="wrap split">
     <div>
       <h2>Buffs and debuffs</h2>
