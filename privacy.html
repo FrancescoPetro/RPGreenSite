@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RPGreen: Privacy policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141425;--panel:#222238;--line:#e8e8f4;--ink:#ecebf7;--dim:#a9a8c8;--gold:#f9c930;--green:#4fbf5f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:22px/1.35 VT323,ui-monospace,Consolas,monospace}
+a{color:var(--gold)}
+a:focus-visible{outline:3px dashed #fff;outline-offset:4px}
+h1,h2{font-family:"Press Start 2P",VT323,monospace;font-weight:400;line-height:1.4;color:var(--gold)}
+h1{font-size:clamp(18px,3vw,26px);margin:0 0 8px}
+h2{font-size:14px;margin:34px 0 8px}
+main{max-width:860px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+.panel{background:var(--panel);border:4px solid var(--line);box-shadow:inset -4px -4px 0 #15152a,6px 6px 0 #000;padding:18px;margin:18px 0}
+.dim{color:var(--dim)}
+ul{padding-left:1.1em}
+li{margin:.35em 0}
+table{border-collapse:collapse;width:100%;font-size:20px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:2px solid #3a3a58}
+th{color:var(--gold);font-weight:400}
+.back{display:inline-block;margin-bottom:22px;color:var(--green);text-decoration:none;font:12px "Press Start 2P",monospace}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">&#9664; RPGreen</a>
+  <h1>Privacy policy</h1>
+  <p class="dim">Effective 16 December 2026 &middot; applies to the RPGreen Android app</p>
+
+  <div class="panel">
+    <p><b>In short:</b> RPGreen has no accounts, no ads, no analytics of its own and no tracking. Your hero, profile, meals, recipes, pantry and weigh-ins are stored only on your phone. A few features need to ask an outside service a question; this page lists exactly what is sent, to whom, and when.</p>
+  </div>
+
+  <h2>What stays on your phone</h2>
+  <ul>
+    <li>Your hero's name, gender, age, height, weight, body measurements, activity level and goal.</li>
+    <li>Everything you log: meals, water, recipes, pantry items, dungeon runs, quests, streaks and weigh-ins.</li>
+    <li>Camera images. Barcodes and package labels are read on the phone itself; pictures are never saved or uploaded.</li>
+  </ul>
+  <p>The developer never receives any of this. It is kept in the app's private storage, and is deleted when you uninstall the app or clear its data. If Android backup is turned on for your Google account, Android may include the app's data in your own device backup, which you control in your phone's settings.</p>
+
+  <h2>What leaves your phone, and when</h2>
+  <table>
+    <tr><th>When</th><th>What is sent</th><th>To</th></tr>
+    <tr><td>You scan or type a barcode</td><td>The barcode number only</td><td><a href="https://world.openfoodfacts.org/terms-of-use">Open Food Facts</a>, a free, open product database</td></tr>
+    <tr><td>You tap &ldquo;Find the restaurant/shop nearby&rdquo;</td><td>Your approximate position (rounded to about 10&nbsp;m), once</td><td><a href="https://wiki.openstreetmap.org/wiki/Overpass_API">Overpass API</a> and <a href="https://photon.komoot.io">Komoot Photon</a>, two OpenStreetMap search services</td></tr>
+    <tr><td>You use the barcode scanner or label reader</td><td>Anonymous diagnostics: phone model, Android version, app version, speed and error codes. No images, no barcodes</td><td>Google, through its on-device <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit</a> library</td></tr>
+  </table>
+  <p>Location is used only at the moment you tap the button, only while the app is open, and is never stored by RPGreen. You can deny the location and camera permissions and still use the rest of the app. These services receive your phone's internet address as part of any connection; their own privacy policies apply to what they do with it.</p>
+
+  <h2>What RPGreen does not do</h2>
+  <ul>
+    <li>No account or sign-in, and no developer server.</li>
+    <li>No ads, no advertising ID, no analytics or crash-reporting service of its own.</li>
+    <li>No selling or sharing of your data with anyone.</li>
+    <li>No background location.</li>
+  </ul>
+
+  <h2>Health information</h2>
+  <p>RPGreen uses your body measurements and what you eat to calculate daily nutrition targets, on the phone. It is a game built on general nutrition guidance for healthy people aged 16 and over. It is not a medical device and does not give medical advice.</p>
+
+  <h2>Children</h2>
+  <p>RPGreen is not meant for children. The app asks for your age and does not let anyone under 16 create a hero.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Change your profile at any time with Update Hero on the Hero page.</li>
+    <li>Delete everything by clearing the app's data in Android settings, or uninstalling the app.</li>
+    <li>Turn the camera and location permissions on or off at any time in Android settings.</li>
+  </ul>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date. For questions, write to <a href="mailto:eelst94@gmail.com">eelst94@gmail.com</a>.</p>
+</main>
+</body>
+</html>

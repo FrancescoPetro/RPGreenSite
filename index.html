@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RPGreen</title>
-<meta name="claude:search" content="Presentation site for RPGreen, an Android app that turns nutrition tracking into a pixel-art RPG where what you eat builds a hero's attributes and restaurant meals become dungeon runs. Visitors see app screenshots, how attributes and dungeons work, and how to install the APK. Dark night-sky retro game look with pixel fonts, like a classic 16-bit game landing page.">
+<meta name="claude:search" content="Presentation site for RPGreen, an Android app that turns nutrition tracking into a pixel-art RPG where what you eat builds a hero's attributes and restaurant meals become dungeon runs, with daily quests, streaks and an Emporium for shopping trips. Visitors see app screenshots, how attributes and dungeons work, and how to install the APK. Dark night-sky retro game look with pixel fonts, like a classic 16-bit game landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
@@ -110,6 +110,10 @@ nav .links a:hover{color:var(--gold)}
 .note{color:var(--dim);font-size:19px;margin-top:14px}
 
 /* Today + effects */
+.perks{list-style:none;margin-top:22px;display:grid;gap:12px}
+.perks li{background:var(--panel);border:4px solid var(--line);box-shadow:inset -4px -4px 0 #15152a,6px 6px 0 #000;padding:12px 16px;font-size:20px;color:var(--dim)}
+.perks b{color:var(--gold)}
+.duo.one img+img{margin-top:0}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .duo{display:flex;gap:16px;justify-content:center}
 .duo img{width:min(240px,48%);border:5px solid #000;border-radius:14px;box-shadow:0 0 0 3px #3b3b5c,8px 8px 0 #000}
@@ -148,7 +152,7 @@ footer b{color:var(--ink);font-weight:400}
 <nav>
   <div class="wrap">
     <a class="brand" href="#top"><img class="pix" src="img/logo.png" alt="">RPGreen</a>
-    <div class="links"><a href="#stats">Stats</a><a href="#day">A day</a><a href="#dungeon">Dungeons</a><a href="#install">Install</a></div>
+    <div class="links"><a href="#stats">Stats</a><a href="#day">A day</a><a href="#quests">Quests</a><a href="#emporium">Emporium</a><a href="#dungeon">Dungeons</a><a href="#install">Install</a></div>
     <a class="btn dl" href="#install">Download</a>
   </div>
 </nav>
@@ -160,7 +164,7 @@ footer b{color:var(--ink);font-weight:400}
       <img class="logo pix" src="img/logo.png" alt="RPGreen hero raising a sword, apple in hand">
       <h1>RPGreen</h1>
       <p class="tag">Every meal builds your hero.</p>
-      <p class="lede">A nutrition tracker disguised as a pixel-art RPG. Log what you eat and your hero's Strength, Vitality, Endurance, Focus and Defence grow with it. Eat out, and your dinner becomes a dungeon run.</p>
+      <p class="lede">A nutrition tracker disguised as a pixel-art RPG. Log what you eat and your hero's Strength, Vitality, Endurance, Focus and Defence grow with it. Eat out, and your dinner becomes a dungeon run. Go shopping, and the Emporium fills your pantry.</p>
       <div class="ctas">
         <a class="btn dl" href="#install">&#9660; Download for Android</a>
         <a class="btn alt" href="#dungeon">See the dungeons</a>
@@ -210,10 +214,41 @@ footer b{color:var(--ink);font-weight:400}
   </div>
 </section>
 
+<section class="band" id="quests">
+  <div class="wrap split">
+    <div>
+      <h2>Something to do every day</h2>
+      <p class="lede">Daily quests, a streak, a chest and a weekly weigh-in give you a reason to come back. None of them ever asks you to eat less.</p>
+      <ul class="perks">
+        <li><b>3 daily quests.</b> A new mix each day, such as eating three different plant foods or reaching your protein target. +30 XP each.</li>
+        <li><b>Streak.</b> Confirm a meal each day. One missed day only pauses it. Rewards at 3, 7 and 14 days, then every 30.</li>
+        <li><b>Daily chest.</b> Open it once a day for 10 to 20 XP.</li>
+        <li><b>Weekly weigh-in.</b> +40 XP, and your targets follow your new weight.</li>
+        <li><b>First steps.</b> New heroes reach level 3 in their first session. Later levels take longer.</li>
+      </ul>
+    </div>
+    <div class="duo one"><img src="img/quests.jpg" alt="Home screen with the daily quests, the streak, the daily chest and the weekly weigh-in"></div>
+  </div>
+</section>
+
+<section class="band" id="emporium" style="padding-top:0">
+  <div class="wrap split">
+    <div class="duo one"><img src="img/emporium.jpg" alt="The Emporium: a market stall above the pantry list"></div>
+    <div>
+      <h2>Back from the shops? Visit the Emporium</h2>
+      <p class="lede">Scan what you bought or add it by hand, and it goes into your home pantry. When you log a meal, pantry foods come first, and what you eat comes out of the pantry.</p>
+      <ul class="perks">
+        <li><b>Healthy shopping pays.</b> Nutri-Score A +10 XP, B +5, fresh plant foods +5, up to 30 XP a day.</li>
+        <li><b>Find the shop nearby.</b> One tap finds the shop you are in on the map.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="band dungeon" id="dungeon">
   <div class="wrap">
     <h2>Eating out? Enter the dungeon</h2>
-    <p class="lede">Restaurant meals are hard to log, so RPGreen turns them into a run. Pick the kind of place, then clear one room per course by logging what you had. Any honest log defeats the monster; healthier dishes hit harder.</p>
+    <p class="lede">Restaurant meals are hard to log, so RPGreen turns them into a run. Tap <b>Find the restaurant nearby</b> and the map picks the dungeon from the cuisine, or pick the kind of place yourself. Then clear one room per course by logging what you had. Any honest log defeats the monster; healthier dishes hit harder.</p>
     <div class="dgrid">
       <div>
         <div class="rooms" id="rooms"></div>
@@ -274,7 +309,7 @@ footer b{color:var(--ink);font-weight:400}
     <div class="big panel">
       <img class="logo pix" src="img/logo.png" alt="">
       <a class="btn dl" id="dlbig" href="#install">&#9660; Download APK</a>
-      <p class="meta" id="dlmeta">Version 0.1.0 · 56 MB · Android 9+</p>
+      <p class="meta" id="dlmeta">Version 0.2.0 · 31 MB · Android 9+</p>
     </div>
   </div>
 </section>
@@ -283,7 +318,7 @@ footer b{color:var(--ink);font-weight:400}
   <div class="wrap">
     <div>
       <p><b>Your data stays on your phone.</b> Meals and your hero are stored on the device. Only barcode lookups go to Open Food Facts, and, when you tap Find nearby in a dungeon or the Emporium, your position goes once to two OpenStreetMap search services (Overpass and Komoot Photon) to find the restaurant or shop you are at. It is never stored.</p>
-      <p>RPGreen gives general nutrition information, not medical advice.</p>
+      <p>RPGreen gives general nutrition information, not medical advice. <a href="privacy.html">Privacy policy</a></p>
     </div>
     <div>
       <p><b>Credits.</b> Food data: USDA FoodData Central SR Legacy and Open Food Facts. Place data: © OpenStreetMap contributors (ODbL). Food art: Alex Kovacs (CC BY 4.0) and the Glionox Items pack. Dungeon art: 0x72 DungeonTileset II (CC0). Font: VT323.</p>
@@ -347,7 +382,7 @@ footer b{color:var(--ink);font-weight:400}
   if (DOWNLOAD_URL) {
     for (const a of document.querySelectorAll("a.dl")) a.href = DOWNLOAD_URL;
   } else {
-    document.getElementById("dlmeta").textContent = "Download link coming soon · Version 0.1.0 · 56 MB · Android 9+";
+    document.getElementById("dlmeta").textContent = "Download link coming soon · Version 0.2.0 · 31 MB · Android 9+";
   }
 }
 </script>
